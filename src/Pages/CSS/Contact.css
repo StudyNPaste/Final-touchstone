@@ -1,0 +1,138 @@
+.contact{
+    padding: 40px;
+}
+.about{
+    margin-bottom: 100px;
+    width: 90%;
+}
+.about h2{
+    font-size: 30px;
+    color: #2e4057;
+}
+.about p{
+    font-size: 18px;
+    letter-spacing: 1px;
+    font-family: 'calibri';
+    line-height: 30px;
+}
+.days-time{
+    display: flex;
+    flex-direction: row;
+}
+.hours h2{
+    font-size: 30px;
+    color: #2e4057;
+}
+.days-time p{
+    border: 1px solid grey;
+    font-size: 18px;
+    padding: 15px 200px;
+    margin: 0;
+}
+#line-break{
+    background-color: #2e4057;
+    height: 1px;
+    width: 100%;
+    margin: 100px 0 30px 0;
+}
+.form-container{
+    padding-bottom: 100px;
+}
+.form-container h2{
+    font-size: 30px;
+    color: #2e4057;
+}
+#contact-form{
+    display: flex;
+    flex-direction: column;
+}
+#contact-form label{
+    padding-bottom: 5px;
+}
+#name,#contact-email,#phone{
+    width: 450px;
+    height: 36px;
+    border-radius:5px;
+    border: none;
+    padding: 0 0 0 3px;
+    box-shadow: 0 0 5px;
+    margin: 10px 0;
+}
+#message{
+    width: 450px;
+    margin-bottom: 10px;
+    box-shadow: 0 0 5px;
+    border-radius: 10px;
+}
+#custom{
+    margin-right: auto;
+    width: 20px;
+    height: 20px;
+}
+.form-btns{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: row;
+}
+.form-btn{
+    margin-right:10px;
+    width: 140px;
+    height: 35px;
+    border-radius: 5px;
+    background-color: #f7b3cc;
+    border: none;
+    box-shadow: 0 0 5px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+}
+.form-btn:hover{
+    background-color: #2e4057;
+    color: #c7b65e;
+    box-shadow: 0 0 10px #f7b3cc;
+}
+
+@media (max-width:1150px) {
+    .about p{
+        font-size: 16px;
+    }
+    .days-time p{
+        padding: 15px 100px;
+    }
+}
+@media (max-width:730px) {
+    .about p{
+        font-size: 14px;
+        letter-spacing: normal;
+    }
+    .days-time p{
+        padding: 10px 50px;
+    }
+    .about h2,.hours h2,.form-container h2{
+        font-size: 22px;
+    }
+}
+@media (max-width:550px) {
+    .contact{
+        padding: 25px 25px 0 25px;
+    }
+    .about p{
+        font-size: 12px;
+        line-height: 22px;
+    }
+    .days-time p{
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+    .about h2,.hours h2,.form-container h2{
+        font-size: 22px;
+    }
+    #name,#contact-email,#phone{
+        width: 280px;
+        height: 30px;
+    }
+    #message{
+        width: 280px;
+    }
+
+}

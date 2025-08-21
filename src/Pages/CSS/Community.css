@@ -1,0 +1,150 @@
+.community{
+    margin: 50px;
+}
+.community h2{
+    color: #2e4057;
+    font-size: 30px;
+    padding: 20px 0;
+}
+.testimonials{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 30px 0;
+    width: 90%;
+    text-align: center;
+    margin: 0 auto;
+}
+.testimonial{
+    width: 28%;
+    font-size: 18px;
+}
+.testimonial h4{
+    color: #ee583f;
+    font-size: 22px;
+}
+.com-involvement{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-bottom: 50px;
+}
+.involvement{
+    background-color: #2e4057;
+    color: #fff7ee;
+    padding: 30px ;
+    border-radius: 10px;
+    width: 29%;
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+.involvement h4 {
+    color: #c7b65e;
+    font-size: 22px;
+}
+.events{
+    padding: 10px 0 80px 0;
+    width: 70%;
+}
+.events h4 {
+    font-size: 22px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #2e4057;
+}
+.events p{
+    font-size: 16px;
+    letter-spacing: 1px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+@media (max-width:1600px) {
+    .testimonial h4{
+        font-size: 18px;
+    }
+    .testimonial p{
+        font-size: 16px;
+    }
+    .involvement{
+        padding: 15px;
+    }
+    .involvement h4{
+        font-size: 18px;
+    }
+    .involvement p{
+        font-size: 14px;
+    }
+    .events h4{
+        font-size: 18px;
+    }
+    .events p{
+        font-size: 14px;
+    }
+}
+@media (max-width:1150px) {
+    .community{
+        margin: 20px;
+    }
+    .testimonial h4{
+        font-size: 16px;
+    }
+    .testimonial p{
+        font-size: 14px;
+    }
+    .involvement{
+        padding: 15px;
+    }
+    .involvement h4{
+        font-size: 16px;
+    }
+    .involvement p{
+        font-size: 13px;
+    }
+    .events h4{
+        font-size: 16px;
+    }
+    
+}
+@media (max-width:900px) {
+    
+    .community h2{
+        font-size: 22px;
+    }
+    .com-involvement{
+        flex-direction: column;
+        padding-bottom: 30px;
+    }
+    .involvement{
+        width: 90%;
+        margin: 10px auto;
+    }
+    .events{
+        width: 90%;
+    }
+}
+@media (max-width:650px) {
+    .community{
+        margin: 20px 10px;
+    }
+    .community h2{
+        font-size: 18px;
+        padding: 0;
+    }
+    .testimonials{
+        width: 100%;
+        justify-content: center;
+        padding: 15px 0;
+    }
+    .testimonial{
+        padding: 5px ;
+        width: 100%;
+    }
+    .testimonial h4{
+        font-size: 14px;
+    }
+    .testimonial p{
+        font-size: 11px;
+    }
+    .events{
+        padding-bottom: 30px;
+    }
+}

@@ -1,0 +1,142 @@
+.navbar{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: #2e4057;
+    box-shadow: 0 0 5px;
+}
+.logo-text{
+    display: flex;
+    flex-direction: row;
+    margin: 5px 20px;
+}
+
+.nav-logo-text{
+    align-content: end;
+    padding: 0 20px;
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 400;
+    color: #fff7ee;
+}
+.hamburger{
+    display: none;
+    width: 30px;
+    height: 35px;
+}
+
+.links {
+    display: flex;
+    flex-direction: row;
+    padding:25px 75px;
+    gap: 25px;
+    margin: 5px 0;
+}
+
+.links a {
+    align-content: end;
+    color: #fff7ee;
+}
+
+.link {
+    padding: 10px 25px;
+    border-radius: 10px;
+    font-size: 18px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: bold;
+}
+.link:hover{
+    background-color: #c7b65e;
+    color: #2e4057;
+}
+
+
+@media (max-width: 1600px) {
+    .nav-logo-text{
+        font-size: 26px;
+    }
+    .link{
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 1150px) {
+    .nav-logo-text{
+        font-size: 20px;
+        padding: 0 10px;
+    }
+    .logo-text{
+        margin-right: 0;
+    }
+    .logo{
+        width: 100px;
+        height: 100px;
+    }
+    .links{
+        gap: 5px;
+        padding: 20px ;
+        margin: 0;
+    }
+    .link{
+        font-size: 15px;
+        padding: 10px 20px;
+    }
+}
+
+@media (max-width: 850px) {
+    .nav-logo-text{
+        font-size: 15px;
+    }
+    .logo{
+        width: 70px;
+        height: 70px;
+    }
+    .logo-text{
+        margin-left: 10px;
+    }
+    .links{
+        padding: 10px;
+    }
+    .link{
+        font-size: 13px;
+        padding: 10px;
+    }
+}
+@media (max-width: 600px) {
+    .hamburger {
+        display: block;
+        width: 25px;
+        height: 25px;
+        padding: 20px 10px 0 0 ;
+    }
+    .links.open{
+        display: flex;
+    }
+    .nav-logo-text{
+        font-size: 14px;
+    }
+    .logo{
+        width: 50px;
+        height: 50px;
+    }
+
+    .links{
+        padding: 10px;
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 55px;
+        right: 10px;
+        background-color: #c7b65e;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    }
+    .link{
+        font-size: 13px;
+        padding: 10px;
+        color: #2e4057;
+    }
+    .link:hover{
+        background-color: #fff7ee;
+    }
+}

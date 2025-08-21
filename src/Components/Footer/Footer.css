@@ -1,0 +1,213 @@
+.foot-container{
+    display: flex;
+    flex-direction: column;
+    background-color: #2e4057;
+    box-shadow: 0 0 10px black;
+}
+.hours-social{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 0 20px;
+}
+.logo-hours{
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    padding: 10px 20px 0 20px;
+}
+#footer-logo{
+    padding-top: 20px;
+}
+.foot-hours p, .foot-hours h4{
+    margin: 0;
+    color: #f7b3cc;
+    text-align: center;
+}
+.foot-hours h4{
+    font-size: 18px;
+    padding: 10px 0;
+}
+.foot-days{
+    padding: 5px;
+    font-size: 14px;
+}
+#form-text{
+    font-size: 20px;
+    color: #fff7ee;
+    font-family: 'roboto';
+    text-align: center;
+    display: block;
+    padding:30px 0 10px 0;
+}
+.form-input{
+    display: flex;
+    justify-content: center;
+}
+#email{
+    width: 450px;
+    height: 36px;
+    border-radius:5px;
+    border: none;
+    padding: 0 0 0 3px;
+    box-shadow: 0 0 5px;
+}
+#sub-btn{
+    width: 120px;
+    height: 40px;
+    border-radius:5px;
+    background-color: #ee583f;
+    font-family: 'calibri';
+    font-size: 16px;
+    margin-top: -2px;
+    margin-left: -5px;
+    padding: 0;
+    border: 1px solid black;
+}
+.social-container{
+    display: flex;
+    align-items: center;
+
+}
+.social{
+    width: 40px;
+    height: 40px;
+    padding: 10px;
+}
+.footer-links{
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    justify-content: center;
+    margin: 0;
+    padding:0 0 10px 0;
+}
+.foot-link{
+    padding: 10px 25px;
+    border-radius: 10px;
+    font-size: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: bold;
+    color: #c7b65e;
+}
+.foot-link:hover{
+    background-color: #c7b65e;
+    color: #2e4057;
+}
+@media (max-width:1450px) {
+    .logo-hours{
+        padding: 0;
+        gap: 25px;
+    }
+    .foot-hours h4{
+        font-size: 16px;
+    }
+    #email{
+        width: 400px;
+    }
+    .social{
+        width: 30px;
+        height: 30px;
+        padding: 5px;
+    }
+}
+@media (max-width:1100px) {
+    #footer-logo{
+        width: 80px;
+        height: 80px;
+        padding-top: 30px;
+    }
+    .hours-social{
+        margin: 0 10px;
+    }
+    .logo-hours{
+        gap: 15px;
+    }
+    .foot-hours h4{
+        font-size: 14px;
+        padding: 5px 0;
+    }
+    .foot-days{
+        font-size: 12px;
+    }
+    #email{
+        width: 275px;
+        height: 30px;
+    }
+    #sub-btn{
+        height: 34px;
+        width: 100px;
+        font-size: 14px;
+    }
+    .foot-link{
+        font-size: 16px;
+    }
+}
+@media (max-width:750px) {
+    #footer-logo{
+        width: 50px;
+        height: 50px;
+        padding: 0px 0  0 25px;
+    }
+    .hours-social{
+        margin: 0 5px;
+    }
+    .logo-hours{
+        gap: 0px;
+        flex-direction: column;
+    }
+    .foot-hours h4{
+        font-size: 12px;
+    }
+    .foot-days{
+        font-size: 10px;
+    }
+    #form-text{
+        font-size: 16px;
+    }
+    #email{
+        width: 220px;
+        height: 26px;
+    }
+    #sub-btn{
+        height: 30px;
+        width: 85px;
+        font-size: 12px;
+    }
+    .footer-links{
+        gap: 10px;
+    }
+    .foot-link{
+        font-size: 14px;
+    }
+    .social-container{
+        align-items: end;
+    }
+}
+@media (max-width:600px) {
+    .newsletter{
+        margin-left: 20px;
+    }
+    #email{
+        width: 130px;
+        font-size: 10px;
+    }
+    #sub-btn{
+        height: 30px;
+        width: 65px;
+        font-size: 10px;
+    }
+    #form-text{
+        font-size: 14px;
+    }
+    .social{
+        width: 20px;
+        height: 20px;
+    }
+    .social-container{
+        margin-left: -40px;
+    }
+    .foot-link{
+        padding: 10px 15px;
+    }
+}
